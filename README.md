@@ -1,2 +1,5 @@
 # my-python-journey
-My journey of learning Python and programming 
+
+Hello!I an learning Python programming .
+This is my first coding journey .
+I will upload my projects here .
